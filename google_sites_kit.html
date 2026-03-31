@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arkansas Pup | Google Sites Embed Kit</title>
+<!-- Google Fonts -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;600&display=swap">
+
+<style>
+/* --- ARKANSAS PUP PREMIUM STYLING --- */
+:root {
+  --bg-primary: #121212;
+  --bg-secondary: #1a1a1a;
+  --accent-gold: #D4AF37;
+  --accent-gold-soft: #B8860B;
+  --text-primary: #F7E7CE;
+  --text-secondary: #A9A9A9;
+  --border-gold: rgba(212, 175, 55, 0.3);
+  --glass: rgba(255, 255, 255, 0.03);
+  --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Outfit', sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 { font-family: 'Playfair Display', serif; font-weight: 700; letter-spacing: -0.02em; }
+
+.luxury-underline {
+  height: 2px; width: 60px;
+  background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+  margin: 1rem auto;
+}
+
+/* Navigation */
+nav {
+  position: fixed; top: 0; width: 100%; z-index: 1000;
+  background: rgba(18, 18, 18, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-gold);
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 1rem 10%;
+}
+
+.logo img { height: 40px; }
+
+.nav-links { display: flex; gap: 2rem; }
+.nav-links a {
+  text-decoration: none; color: var(--text-primary);
+  font-size: 0.8rem; font-weight: 400; text-transform: uppercase;
+  letter-spacing: 0.15em; transition: var(--transition);
+}
+.nav-links a:hover { color: var(--accent-gold); }
+@media (max-width: 768px) { .nav-links { display: none; } }
+
+/* Hero Section */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 10% 4rem;
+  background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+  overflow: hidden;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  max-width: 1400px;
+  width: 100%;
+}
+
+.hero-content {
+  flex: 1.2;
+  text-align: left;
+}
+
+.hero-image {
+  flex: 0.8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border: 1px solid var(--border-gold);
+  padding: 10px;
+  background: rgba(212, 175, 55, 0.05);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+  transition: var(--transition);
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  margin-bottom: 1.5rem;
+  background: linear-gradient(135deg, #FFF, var(--accent-gold));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+}
+
+.hero-description {
+  max-width: 800px; margin-bottom: 2rem; font-size: 1.1rem; opacity: 0.9; line-height: 1.6;
+}
+
+/* About Section */
+.section-padding { padding: 6rem 10%; background-color: var(--bg-secondary); }
+
+/* Puppy Cards */
+.grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem; max-width: 1100px; margin: 4rem auto 0;
+}
+
+.puppy-card {
+  background: var(--glass); border: 1px solid var(--border-gold);
+  border-radius: 2px; overflow: hidden; transition: var(--transition);
+  text-align: center;
+}
+
+.puppy-card:hover { transform: translateY(-10px); border-color: var(--accent-gold); background: rgba(212, 175, 55, 0.05); }
+
+.image-container { width: 100%; aspect-ratio: 1/1; background-color: #000; overflow: hidden; }
+
+.image-container img { width: 100%; height: 100%; object-fit: cover; opacity: 0.8; transition: var(--transition); }
+
+.puppy-card:hover .image-container img { opacity: 1; transform: scale(1.05); }
+
+.card-content { padding: 2rem; }
+
+.status-tag {
+  display: inline-block; padding: 0.4rem 1.2rem; background: var(--border-gold);
+  border: 1px solid var(--accent-gold); color: var(--accent-gold);
+  font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; border-radius: 50px; margin-bottom: 1rem;
+}
+
+.cta-button {
+  display: inline-block; margin-top: 1rem; padding: 1rem 2.5rem;
+  background: linear-gradient(135deg, var(--accent-gold), var(--accent-gold-soft));
+  color: #000; text-decoration: none; font-weight: 600; border-radius: 2px;
+  text-transform: uppercase; letter-spacing: 0.15em; transition: var(--transition);
+}
+
+.cta-button:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3); }
+
+/* Inquiry Form */
+.inquiry { padding: 6rem 10%; background-color: #000; }
+.form-container { max-width: 600px; margin: 0 auto; text-align: left; border: 1px solid var(--border-gold); padding: 3rem; }
+
+.form-group { margin-bottom: 1.5rem; }
+.form-group label { display: block; font-size: 0.75rem; color: var(--accent-gold); margin-bottom: 0.5rem; text-transform: uppercase; }
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%; padding: 0.8rem; background: transparent; border: none; border-bottom: 1px solid var(--border-gold); color: white;
+}
+
+@media (max-width: 992px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 3rem;
+  }
+}
+@media (max-width: 768px) { .section-padding { padding: 4rem 5%; } }
+
+/* Gallery Section */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 400px;
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 4rem auto 0;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-gold);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+/* No special span for 4 items, keep it uniform 2x2 */
+.gallery-item:nth-child(1) {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 1, 0.3, 1);
+  opacity: 0.85;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+  opacity: 1;
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  display: flex;
+  align-items: flex-end;
+  padding: 1.5rem;
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.gallery-item:hover .gallery-overlay {
+  opacity: 1;
+}
+
+.gallery-overlay span {
+  color: var(--accent-gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.1rem;
+}
+
+/* Lightbox Modal */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.98);
+  backdrop-filter: blur(15px);
+  z-index: 2000;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  cursor: zoom-out;
+}
+
+.lightbox-content {
+  max-width: 90%;
+  max-height: 85vh;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 0 100px rgba(0,0,0,1);
+  animation: fadeIn 0.5s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.close-lightbox {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  color: var(--accent-gold);
+  font-size: 4rem;
+  font-weight: 100;
+  cursor: pointer;
+  transition: var(--transition);
+  line-height: 1;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 992px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .gallery-grid { grid-template-columns: 1fr; grid-auto-rows: 300px; }
+  .gallery-item:nth-child(1) { grid-column: span 1; grid-row: span 1; }
+}
+</style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">
+           <img src="file:///C:/Users/kyler/.gemini/antigravity/brain/7e456b3d-bd0d-4dda-a9b9-5a614dd929cf/arkansas_pup_logo_gold_on_black_luxury_mountain_1774920862800_1774920878767.png" alt="ARKANSAS PUP">
+        </a>
+        <div class="nav-links">
+            <a href="#about">Home</a>
+            <a href="#puppies">Available Puppies</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#inquiry">Inquire</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 style="font-size: 3.5rem; margin-bottom: 1.5rem; letter-spacing: 0.05em;">ARKANSAS PUP</h1>
+                <div class="luxury-underline" style="margin-left: 0;"></div>
+                <p class="hero-description">
+                    Arkansas Pup is a premier, boutique home kennel of ACA-registered West Highland White Terriers, nestled in the heart of the Ozark National Forest in Mountainburg, AR. Our West Highland White Terrier Westies are raised -not bred- for health, temperament, and the iconic bold spirit of the Scottish Highlands.
+                </p>
+            </div>
+            <div class="hero-image">
+                <img src="assets/hero.jpg" alt="Susie Portrait" style="width: 100%; border: 1px solid var(--border-gold); padding: 5px; box-shadow: 0 20px 40px rgba(0,0,0,0.4);">
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section-padding">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p style="text-transform: uppercase; letter-spacing: 0.2rem; font-size: 0.7rem; color: var(--accent-gold); margin-bottom: 2rem;">The Natural State Standard</p>
+            <p style="font-size: 1.2rem; line-height: 1.8; color: #FFF; font-style: italic;">
+                "Raised in the fresh air of the Boston Mountains, our puppies benefit from a socialized, family-oriented environment that prepares them for a lifetime of companionship."
+            </p>
+            <div class="luxury-underline" style="margin: 3rem auto;"></div>
+            <p style="font-size: 1rem; line-height: 1.6; opacity: 0.8;">
+                We specialize in high-pedigree Westies that meet the highest standards. Our pups are loved and meticulously cared for. Experience the difference of a pup raised in the Natural State.
+            </p>
+        </div>
+    </section>
+
+    <section id="puppies" class="section-padding" style="background-color: #121212;">
+        <div style="text-align: center;">
+            <p style="text-transform: uppercase; letter-spacing: 0.2rem; font-size: 0.7rem; color: var(--accent-gold);">Now Available</p>
+            <h2 style="font-size: 2.2rem; margin-top: 1rem;">Find Your Forever Companion</h2>
+            <div class="luxury-underline"></div>
+        </div>
+
+        <div class="grid">
+            <!-- PORTRAIT: SUSIE -->
+            <div class="puppy-card">
+                <div class="image-container">
+                    <img src="assets/SUSIEMAIN.JPG" alt="Susie">
+                </div>
+                <div class="card-content">
+                    <span class="status-tag">SUSIE</span>
+                    <p style="color: var(--accent-gold); font-size: 0.7rem; letter-spacing: 0.1em; margin-bottom: 0.5rem;">FEMALE</p>
+                    <p class="card-age" data-birth="2026-02-23" style="font-weight: 600; font-size: 1.1rem; color: #FFF; margin-bottom: 1rem;">Litter Age: Calculating...</p>
+                    <p style="opacity: 0.7; font-size: 0.9rem; font-style: italic;">"Our leader. A gentle and nurturing soul."</p>
+                </div>
+            </div>
+
+            <!-- PORTRAIT: BO -->
+            <div class="puppy-card">
+                <div class="image-container">
+                    <img src="assets/BOMAIN.JPG" alt="Bo">
+                </div>
+                <div class="card-content">
+                    <span class="status-tag">BO</span>
+                    <p style="color: var(--accent-gold); font-size: 0.7rem; letter-spacing: 0.1em; margin-bottom: 0.5rem;">MALE</p>
+                    <p class="card-age" data-birth="2026-02-23" style="font-weight: 600; font-size: 1.1rem; color: #FFF; margin-bottom: 1rem;">Litter Age: Calculating...</p>
+                    <p style="opacity: 0.7; font-size: 0.9rem; font-style: italic;">"Distinct black nose and a curious explorer."</p>
+                </div>
+            </div>
+
+            <!-- PORTRAIT: DAISY -->
+            <div class="puppy-card">
+                <div class="image-container">
+                    <img src="assets/DAISYMAIN.JPG" alt="Daisy">
+                </div>
+                <div class="card-content">
+                    <span class="status-tag">DAISY</span>
+                    <p style="color: var(--accent-gold); font-size: 0.7rem; letter-spacing: 0.1em; margin-bottom: 0.5rem;">FEMALE</p>
+                    <p class="card-age" data-birth="2026-02-23" style="font-weight: 600; font-size: 1.1rem; color: #FFF; margin-bottom: 1rem;">Litter Age: Calculating...</p>
+                    <p style="opacity: 0.7; font-size: 0.9rem; font-style: italic;">"Pure joy and a very affectionate companion."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-padding" style="background-color: #0c0c0c;">
+        <div style="text-align: center;">
+            <p style="text-transform: uppercase; letter-spacing: 0.2rem; font-size: 0.7rem; color: var(--accent-gold);">The Gallery</p>
+            <h2 style="font-size: 2.2rem; margin-top: 1rem;">Gallery</h2>
+            <div class="luxury-underline"></div>
+        </div>
+
+        <div class="gallery-grid">
+            <div class="gallery-item" onclick="openLightbox('assets/gallery1.jpg')">
+                <img src="assets/gallery1.jpg" alt="Gallery Photo 1">
+            </div>
+            <div class="gallery-item" onclick="openLightbox('assets/gallery2.jpg')">
+                <img src="assets/gallery2.jpg" alt="Gallery Photo 2">
+            </div>
+            <div class="gallery-item" onclick="openLightbox('assets/gallery3.jpg')">
+                <img src="assets/gallery3.jpg" alt="Gallery Photo 3">
+            </div>
+            <div class="gallery-item" onclick="openLightbox('assets/gallery4.jpg')">
+                <img src="assets/gallery4.jpg" alt="Gallery Photo 4">
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <section id="inquiry" class="inquiry">
+        <div style="text-align: center; margin-bottom: 3rem;">
+            <p style="text-transform: uppercase; letter-spacing: 0.2rem; font-size: 0.7rem; color: var(--accent-gold);">Private Inquiry</p>
+            <h2 style="color: white; font-size: 2rem;">Begin Your Journey</h2>
+            <div class="luxury-underline"></div>
+        </div>
+
+        <div class="form-container">
+            <form action="#">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Entry name for documentation">
+                </div>
+                <div class="form-group">
+                    <label>Preferred Email Address</label>
+                    <input type="email" placeholder="Best address for documentation">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="(555) 000-0000">
+                </div>
+                <div class="form-group">
+                    <label>Best Time to Reach Out</label>
+                    <input type="text" placeholder="e.g., Weekdays after 5 PM">
+                </div>
+                <div class="form-group">
+                    <label>Inquiry Details</label>
+                    <textarea rows="4" placeholder="Tell us about the home you offer..."></textarea>
+                </div>
+                <button type="submit" class="cta-button" style="width: 100%; border: none; cursor: pointer;">Submit Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="padding: 4rem; background: #000; text-align: center; border-top: 1px solid var(--border-gold); color: var(--text-secondary); font-size: 0.7rem;">
+        <p style="color: var(--accent-gold); margin-bottom: 1rem; letter-spacing: 0.2em;">ARKANSASPUP.COM</p>
+        <p>&copy; 2026 ARKANSAS PUP | MOUNTAINBURG, AR</p>
+    </footer>
+
+    <script>
+    /* --- DYNAMIC AGE COUNTER --- */
+    function updateAges() {
+        const ageElements = document.querySelectorAll('.card-age');
+        ageElements.forEach(el => {
+            const birthDate = new Date(el.getAttribute('data-birth'));
+            const today = new Date();
+            const diffTime = Math.abs(today - birthDate);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+            const weeks = Math.floor(diffDays / 7);
+            const days = diffDays % 7;
+            el.innerHTML = `LITTER AGE: ${weeks} WEEKS, ${days} DAYS`;
+        });
+    }
+    updateAges();
+
+    /* --- LIGHTBOX LOGIC --- */
+    function openLightbox(src) {
+        document.getElementById('lightbox').style.display = 'flex';
+        document.getElementById('lightbox-img').src = src;
+        document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+        document.getElementById('lightbox').style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
+    </script>
+</body>
+</html>
